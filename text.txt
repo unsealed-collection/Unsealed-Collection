@@ -1,0 +1,77 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Unsealed Collection | Storefront</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        body { background-color: #0a0a0a; color: white; font-family: 'Inter', sans-serif; }
+        .glass { background: rgba(255, 255, 255, 0.03); backdrop-filter: blur(12px); border: 1px solid rgba(255, 255, 255, 0.1); }
+        .insta-gradient { background: linear-gradient(45deg, #f09433 0%, #e6683c 25%, #dc2743 50%, #cc2366 75%, #bc1888 100%); }
+        .hero-glow { box-shadow: 0 0 50px -10px rgba(239, 68, 68, 0.3); }
+    </style>
+</head>
+<body class="flex flex-col items-center p-6 min-h-screen bg-[radial-gradient(circle_at_top,_var(--tw-gradient-stops))] from-red-900/20 via-black to-black">
+
+    <div class="w-full max-w-md text-center mt-8 mb-10">
+        <img src="logo.png" alt="Unsealed Collection Logo" class="w-64 mx-auto drop-shadow-2xl hero-glow rounded-xl">
+        <p class="text-blue-400 font-bold tracking-widest text-xs mt-4 uppercase">Pokemon & Dragon Ball Specialist</p>
+    </div>
+
+    <div class="w-full max-w-md space-y-4">
+        
+        <a href="https://www.instagram.com/unsealedcollection" class="insta-gradient w-full py-4 px-6 rounded-2xl flex items-center justify-between shadow-lg hover:brightness-110 transition-all active:scale-95">
+            <span class="font-bold">Follow @UnsealedCollection</span>
+            <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069z"/></svg>
+        </a>
+
+        <div class="glass w-full p-6 rounded-3xl">
+            <h2 class="text-sm font-black text-slate-400 mb-6 tracking-widest uppercase flex items-center gap-2">
+                <span class="w-2 h-2 bg-red-500 rounded-full animate-ping"></span>
+                Catch Me Live
+            </h2>
+            <div class="space-y-6">
+                <div class="flex justify-between items-center group">
+                    <div class="border-l-4 border-yellow-500 pl-4">
+                        <p class="font-extrabold text-lg">Hypecon</p>
+                        <p class="text-xs text-slate-500">Roseville, CA</p>
+                    </div>
+                    <div class="text-right">
+                        <p class="text-sm font-bold text-yellow-500">APR 04</p>
+                        <p class="text-[10px] text-slate-600">SATURDAY</p>
+                    </div>
+                </div>
+
+                <div class="flex justify-between items-center group">
+                    <div class="border-l-4 border-blue-600 pl-4">
+                        <p class="font-extrabold text-lg">East Bay Show</p>
+                        <p class="text-xs text-slate-500">Santa Clara, CA</p>
+                    </div>
+                    <div class="text-right">
+                        <p class="text-sm font-bold text-blue-500">APR 25-26</p>
+                        <p class="text-[10px] text-slate-600">WEEKEND</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="mt-8 w-full max-w-md grid grid-cols-2 gap-4">
+        <div class="glass p-4 rounded-2xl text-center">
+            <p class="text-[10px] text-slate-500 uppercase font-bold mb-1">Status</p>
+            <p class="text-sm text-green-400 font-bold">Buying/Trading</p>
+        </div>
+        <div class="glass p-4 rounded-2xl text-center">
+            <p class="text-[10px] text-slate-500 uppercase font-bold mb-1">Specialty</p>
+            <p class="text-sm text-blue-400 font-bold">Raw & Graded</p>
+        </div>
+    </div>
+
+    <footer class="mt-12 mb-8 text-slate-700 text-[10px] font-bold tracking-[0.2em] uppercase">
+        Unsealed Collection • Modesto, CA
+    </footer>
+
+</body>
+</html>
